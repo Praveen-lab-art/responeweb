@@ -1,0 +1,34 @@
+TEAM SEAT MANAGEMENT
+
+Adding Seats
+Go to Settings > Team > Members > Invite Member. Each invited member who
+accepts consumes one seat and is billed on a prorated basis for the
+remainder of the current billing cycle, then at full price on subsequent
+cycles.
+
+Removing Seats
+Removing a member (Settings > Team > Members > Remove) immediately frees
+their seat for reassignment but does NOT issue a prorated refund for the
+current billing cycle — the seat reduction is reflected starting next
+cycle's invoice.
+
+Pending Invitations
+Pending (not-yet-accepted) invitations reserve a seat for up to 14 days. If
+unaccepted after 14 days, the invitation expires automatically and the
+reserved seat is released.
+
+Role-Based Access
+- Owner: full billing and account-deletion control; only one per
+  organization, transferable via Settings > Team > Transfer Ownership.
+- Admin: can manage members, billing, and integrations, but cannot delete
+  the organization or transfer ownership.
+- Member: standard product access, no billing or member-management access.
+- Viewer (read-only): available on Pro and Enterprise plans; does not
+  consume a full-price seat (billed at 25% of a standard seat).
+
+Bulk Seat Management (Enterprise)
+Enterprise organizations can manage seats via SCIM provisioning, which
+automatically adds/removes seats based on group membership in the
+connected identity provider. See the SSO/SAML Integration Guide for IdP
+setup; SCIM is configured separately under Settings > Organization >
+Provisioning.

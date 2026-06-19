@@ -1,0 +1,37 @@
+BILLING POLICY
+
+1. Billing Cycle
+All subscriptions are billed monthly in advance, on the same calendar day
+the subscription was originally activated. If that day does not exist in a
+given month (e.g. the 31st), billing occurs on the last day of that month.
+
+2. Accepted Payment Methods
+We accept Visa, Mastercard, American Express, and ACH bank transfers for
+Enterprise plans. Payment methods can be updated at Settings > Billing >
+Payment Methods.
+
+3. Failed Payments
+If a scheduled payment fails, we automatically retry on day 1, day 3, and
+day 7 after the failure. Accounts are placed in "Past Due" status during
+this window and remain fully functional. If all three retries fail, the
+account is downgraded to the Free tier on day 8.
+
+4. Duplicate Charges
+Duplicate charges can occur if a payment is retried by the card network
+after a temporary processing delay, even though our system only issued one
+charge request. Any genuine duplicate charge confirmed by our billing team
+is refunded in full within 5-7 business days. Refund requests of this kind
+must be routed to a human billing specialist for verification before any
+refund is issued — do not promise a refund amount or timeline to a customer
+without that verification.
+
+5. Proration
+Upgrading mid-cycle is prorated based on days remaining in the current
+billing period. Downgrading takes effect at the start of the next billing
+cycle; no partial-period refund is issued for downgrades.
+
+6. Invoices and Tax Documentation
+Invoices are available under Settings > Billing > Invoice History as PDF
+downloads. VAT/GST identification numbers can be added under Settings >
+Billing > Tax Information and will appear on all future invoices (not
+retroactively on past invoices).

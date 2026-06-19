@@ -1,0 +1,40 @@
+PAYMENT FAILURE TROUBLESHOOTING
+
+Common Decline Reasons
+1. Insufficient funds — the card issuer declined due to available balance.
+2. Expired card — the card on file has passed its expiration date.
+3. CVV mismatch — the security code entered does not match the issuer's
+   record.
+4. Issuer fraud block — the issuing bank flagged the transaction as
+   potentially fraudulent (common for first-time large purchases or
+   purchases made while traveling internationally).
+5. Card not enabled for online/recurring payments — some debit cards
+   require the cardholder to call their bank to enable recurring billing.
+
+What the Customer Should Do
+- Try a different payment method if available.
+- Contact the card issuer directly for reasons 1, 3, and 4 — we do not
+  receive more detail from the payment processor than a generic decline
+  code, so the issuing bank is the only party that can explain the
+  specific reason.
+- Update card details at Settings > Billing > Payment Methods if the card
+  was reissued or expired.
+
+What Support Can Confirm
+- The exact UTC timestamp of each attempted charge.
+- The generic decline code returned by the processor (e.g.
+  "do_not_honor", "insufficient_funds", "expired_card").
+- Whether the account is currently in "Past Due" status and how many
+  retry attempts remain before downgrade.
+
+What Support Cannot Do
+- Support cannot manually force a charge to succeed or bypass the card
+  issuer's decline.
+- Support cannot view full card numbers or CVV — only the last 4 digits
+  and card brand are stored.
+
+Escalation
+If a customer reports being charged despite seeing a decline message, this
+is treated as a potential duplicate-charge / billing-error case and should
+be escalated to a human billing specialist for processor-level
+verification.

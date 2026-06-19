@@ -1,0 +1,34 @@
+SUBSCRIPTION CANCELLATION POLICY
+
+How to Cancel
+Go to Settings > Billing > Subscription > Cancel Plan. Cancellation takes
+effect at the end of the current paid billing period — you retain full
+access until then. There is no early-termination fee on monthly or annual
+plans.
+
+What Happens to Your Data After Cancellation
+- Your account and data are retained in a read-only state for 30 days after
+  cancellation, in case you choose to reactivate.
+- After 30 days, all customer data is permanently deleted from production
+  systems and queued for deletion from backups within an additional 60
+  days, per our data retention schedule.
+- You can request an immediate data export before cancelling via Settings >
+  Data > Export All Data (see Data Export Guide).
+
+Reactivating a Cancelled Subscription
+If you reactivate within the 30-day retention window, all data, settings,
+and integrations are restored automatically. After the 30-day window,
+reactivation creates a fresh account with no prior data.
+
+Enterprise Contract Cancellations
+Enterprise plans are governed by a signed order form with a fixed contract
+term (typically 12 months) and may include an early-termination clause.
+Any cancellation request for an Enterprise contract must be routed to the
+account's Customer Success Manager and Legal/Billing — self-service
+cancellation is not available for contracted Enterprise accounts.
+
+Downgrading Instead of Cancelling
+If your concern is cost rather than no longer needing the product, consider
+downgrading to a lower tier instead — see Settings > Billing > Change Plan.
+Downgrades preserve all existing data, subject to the lower tier's storage
+and seat limits.

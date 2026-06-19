@@ -1,0 +1,36 @@
+DATA EXPORT AND GDPR / PRIVACY POLICY
+
+Self-Service Data Export
+Go to Settings > Data > Export All Data. You can choose CSV or JSON format.
+Exports include all records you own (projects, messages, files metadata,
+and account settings) but exclude other organization members' private
+data. Large exports (>1 GB) are delivered via a downloadable link emailed
+within 24 hours rather than an instant browser download.
+
+GDPR: Right to Access
+EU/UK users may request a full data export as described above at any time,
+free of charge, fulfilling the GDPR Article 15 "right of access."
+
+GDPR: Right to Erasure ("Right to be Forgotten")
+Submitting an account deletion request (Settings > Account > Delete
+Account) begins permanent erasure of personal data within 30 days. Some
+data may be retained longer where required by law (e.g. financial records
+needed for tax compliance, typically retained 7 years) — this exception is
+disclosed in our Privacy Policy. Deletion requests citing GDPR explicitly,
+or coming from a data protection authority, must be escalated to our
+Privacy/Legal team rather than processed as a standard account deletion,
+since these carry statutory response deadlines (typically 30 days under
+GDPR Article 12).
+
+Data Processing Agreements (DPA)
+Enterprise customers requiring a signed DPA for their own compliance can
+request one via Settings > Legal > Request DPA, or by contacting their
+account manager.
+
+Data Breach Notification
+In the event of a confirmed data breach affecting personal data, affected
+customers are notified within 72 hours of confirmation, consistent with
+GDPR Article 33 obligations. Any inbound message reporting a suspected
+breach must be escalated immediately to the Security Incident Response
+team — do not attempt to triage or reassure the customer about scope or
+impact without Security's confirmation.

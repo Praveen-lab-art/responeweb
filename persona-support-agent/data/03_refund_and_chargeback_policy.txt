@@ -1,0 +1,31 @@
+REFUND AND CHARGEBACK POLICY
+
+Eligibility for Refunds
+- Monthly subscriptions: refundable within 7 days of the charge if the
+  product was not meaningfully used (less than 60 minutes of active usage).
+- Annual subscriptions: refundable within 14 days of the charge under the
+  same usage condition.
+- Add-on purchases (extra seats, storage packs) are non-refundable once
+  provisioned, except in cases of confirmed billing error.
+
+Handling Refund Demands
+Any message containing an explicit refund demand, a threat of chargeback,
+or a dispute of charge legitimacy must be escalated to a human billing
+specialist. Support agents (human or automated) should not approve, deny,
+or quote a specific refund amount directly to the customer. Acknowledge the
+request, gather the necessary details (account email, charge date, amount,
+reason), and hand off.
+
+Chargebacks
+If a customer initiates a chargeback through their bank rather than going
+through our support channel, the account is automatically suspended pending
+resolution, since chargebacks incur a dispute fee from the payment
+processor. Customers are encouraged to contact support before filing a
+chargeback so the issue can typically be resolved faster (within 5-7
+business days) without account suspension.
+
+Fraud Investigations
+Reports of unauthorized charges (e.g. "I never made this purchase") are
+treated as potential fraud and are routed directly to the Trust & Safety
+team, who will verify the account's login history and device fingerprints
+before issuing any refund or account action.
